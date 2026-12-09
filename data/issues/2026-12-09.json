@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-09",
+  "label": "2026年12月9日（週三）",
+  "generatedAt": "2026-12-09T15:35:57.925Z",
+  "totalCandidates": 13,
+  "newPapers": 2,
+  "papers": [
+    {
+      "pmid": "43156153",
+      "doi": "10.1002/hec.70171",
+      "title": "Geographical Accessibility to Gambling Venues and Suicide.",
+      "abstract": "Worldwide, gambling can cause economic and health-related harm to individuals and communities. Policy responses to reduce these harms require evidence on the effects of features of the gambling environment. This study explores whether geographical accessibility to gambling venues impacts suicides. We construct a longitudinal spatial data set with information on the number of gambling venues and suicides in Australian neighbourhoods from 2001 to 2018, and exploit changes in accessibility induced by venue openings and closures. The closure of a gambling venue is estimated to decrease the number of suicides per year in that area by 9.8%. Effects of gambling venues in neighboring areas are small and statistically insignificant, indicating that the relationship between venue access and suicide is concentrated close to the venue location.",
+      "journal": "Health economics",
+      "publicationDate": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156153/",
+      "summary": "Worldwide, gambling can cause economic and health-related harm to individuals and communities. Policy responses to reduce these harms require evidence on the effects of features of the gambling environment. This study explores whether geographical accessibility to gambling venues impacts suicides. We construct a longitudinal spatial data set with information on the number of gambling venues and suicides in Australian neighbourhoods from 2001 to 2018, and exploit changes in accessibility induced by venue openings and closures. The closure of a gambling venue is estimated to decrease the number of suicides per year in that area by 9.8%. Effects of gambling venues in neighboring areas are small and statistically insignificant, indicating that the relationship between venue access and suicide is concentrated close to the venue location.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    },
+    {
+      "pmid": "43155758",
+      "doi": "10.1186/s12913-026-16355-4",
+      "title": "Comment on: health literacy interventions and health literacy-related outcomes for older adults: a systematic review.",
+      "abstract": "This letter addresses a recently published systematic review that aimed to synthesize evidence on health literacy interventions and related outcomes among older adults, particularly regarding their ability to access, understand, and use health information. Although the review provides relevant insights into health literacy interventions for older adults, several methodological and conceptual issues warrant further consideration, as they may influence the interpretation and applicability of its findings.",
+      "journal": "BMC health services research",
+      "publicationDate": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155758/",
+      "summary": "This letter addresses a recently published systematic review that aimed to synthesize evidence on health literacy interventions and related outcomes among older adults, particularly regarding their ability to access, understand, and use health information. Although the review provides relevant insights into health literacy interventions for older adults, several methodological and conceptual issues warrant further consideration, as they may influence the interpretation and applicability of its findings.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
+}
