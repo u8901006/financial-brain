@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-10",
+  "label": "2026年12月10日（週四）",
+  "generatedAt": "2026-12-10T17:20:43.516Z",
+  "totalCandidates": 14,
+  "newPapers": 2,
+  "papers": [
+    {
+      "pmid": "43160089",
+      "doi": "10.1016/j.biopsycho.2026.109432",
+      "title": "Perceived chronic time poverty and resting frontal alpha asymmetry: Associations with motivational tendencies.",
+      "abstract": "Perceived chronic time poverty-the recurring subjective sense of insufficient time-has been associated with poorer well-being, but its neurophysiological correlates remain unclear. Guided by Reinforcement Sensitivity Theory, we examined resting EEG in 62 college students to test whether perceived chronic time poverty was associated with frontal alpha asymmetry (FAA) and whether self-reported motivational tendencies showed indirect associations. Greater perceived chronic time poverty was associated with a more right-lateralized FAA pattern after adjustment for demographic and state-affect covariates. Neither the BIS- nor BAS-related tendency showed a significant indirect effect on overall FAA. Secondary component-level analyses of the F3 and F4 inverse-alpha scores showed preliminary BIS- and BAS-related indirect associations. Because these scores and FAA are mathematically interdependent and may share signal variance, the component findings were not treated as independent evidence of localized hemispheric mechanisms or a one-to-one FAA-motivation mapping. The results provide preliminary evidence of an association between perceived chronic time poverty and resting FAA, but its functional meaning remains uncertain. Given the cross-sectional design and modest sample, larger longitudinal and experimental studies are needed.",
+      "journal": "Biological psychology",
+      "publicationDate": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160089/",
+      "summary": "Perceived chronic time poverty-the recurring subjective sense of insufficient time-has been associated with poorer well-being, but its neurophysiological correlates remain unclear. Guided by Reinforcement Sensitivity Theory, we examined resting EEG in 62 college students to test whether perceived chronic time poverty was associated with frontal alpha asymmetry (FAA) and whether self-reported motivational tendencies showed indirect associations. Greater perceived chronic time poverty was associated with a more right-lateralized FAA pattern after adjustment for demographic and state-affect covariates. Neither the BIS- nor BAS-related tendency showed a significant indirect effect on overall FAA. Secondary component-level analyses of the F3 and F4 inverse-alpha scores showed preliminary BIS- and BAS-related indirect associations. Because these scores and FAA are mathematically interdependent and may share signal variance, the component findings were not treated as independent evidence of localized hemispheric mechanisms or a one-to-one FAA-motivation mapping. The results provide preliminary evidence of an association between perceived chronic time poverty and resting FAA, but its functional meaning remains uncertain. Given the cross-sectional design and modest sample, larger longitudinal and experimental studies are needed.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    },
+    {
+      "pmid": "43160088",
+      "doi": "10.1016/j.biopsycho.2026.109440",
+      "title": "Time poverty reduces empathy for social pain and prosocial intentions: Behavioral and neural evidence.",
+      "abstract": "Time poverty-the subjective experience of having insufficient time-is common in modern life, yet its consequences for empathy remain poorly understood. Combining behavioral measures with event-related potentials (ERPs) and time-frequency analyses, we examined how time poverty affects empathy for social pain and the willingness to comfort. Participants were assigned to high or low time poverty via a work schedule simulation and subsequently viewed social pain or neutral pictures, rating the target person's perceived unpleasantness and willingness to comfort in a mixed design. Behaviorally, the high time poverty group showed a smaller pain-versus-neutral difference in perceived target unpleasantness and willingness to comfort. ERP results showed that, the differentiation in P3 amplitudes between social pain and neutral pictures was attenuated under high time poverty. Time-frequency analyses revealed a corresponding reduction in late theta power differentiation. No significant main effects or interactions were found for N2 amplitude, LPP amplitude, early theta power, or posterior alpha power. Together, these findings provide preliminary evidence that time poverty may attenuate differentiation between social pain and neutral stimuli during later processing and reduce willingness to offer comfort.",
+      "journal": "Biological psychology",
+      "publicationDate": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160088/",
+      "summary": "Time poverty-the subjective experience of having insufficient time-is common in modern life, yet its consequences for empathy remain poorly understood. Combining behavioral measures with event-related potentials (ERPs) and time-frequency analyses, we examined how time poverty affects empathy for social pain and the willingness to comfort. Participants were assigned to high or low time poverty via a work schedule simulation and subsequently viewed social pain or neutral pictures, rating the target person's perceived unpleasantness and willingness to comfort in a mixed design. Behaviorally, the high time poverty group showed a smaller pain-versus-neutral difference in perceived target unpleasantness and willingness to comfort. ERP results showed that, the differentiation in P3 amplitudes between social pain and neutral pictures was attenuated under high time poverty. Time-frequency analyses revealed a corresponding reduction in late theta power differentiation. No significant main effects or interactions were found for N2 amplitude, LPP amplitude, early theta power, or posterior alpha power. Together, these findings provide preliminary evidence that time poverty may attenuate differentiation between social pain and neutral stimuli during later processing and reduce willingness to offer comfort.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
+}
