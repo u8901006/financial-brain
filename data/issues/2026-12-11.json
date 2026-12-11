@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "label": "2026年12月11日（週五）",
+  "generatedAt": "2026-12-11T18:43:45.567Z",
+  "totalCandidates": 16,
+  "newPapers": 5,
+  "papers": [
+    {
+      "pmid": "42934159",
+      "doi": "10.1002/hec.70165",
+      "title": "The Effects of Health Shocks on Time Spent in Home Production.",
+      "abstract": "This paper examines the causal impact of health shocks on time spent in home production among retired individuals. Two channels with opposite predictions motivate the analysis: health shocks may tighten household budgets, inducing substitution toward home-produced goods (income effect), or they may reduce the physical and functional capacity to perform domestic tasks (impairing effect). Using longitudinal data from the Health and Retirement Study, I estimate condition-specific causal effects of ten health conditions on home production in a staggered difference-in-differences design. Conditions that impair functional capacity, such as psychiatric conditions, depression on the Center for Epidemiological Studies Depression (CES-D) scale, and adverse self-reported health, reduce home production substantially. Psychiatric conditions reduce weekly home production by 3.2&#xa0;hours, a 16% decline; CES-D depression and self-reported health shocks each reduce it by approximately 1&#xa0;hour per week. Conditions that raise out-of-pocket medical costs but impose modest functional limitations produce no increase. The evidence therefore supports the impairing effect and gives no support to the income effect. The decline is not fully offset by increased help utilization or by spending on market substitutes such as housekeeping services, prepared meals, and yard work. Health shocks thus impose welfare costs beyond what monetary measures alone capture, with direct implications for the design of home- and community-based support services for retirees.",
+      "journal": "Health economics",
+      "publicationDate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42934159/",
+      "summary": "This paper examines the causal impact of health shocks on time spent in home production among retired individuals. Two channels with opposite predictions motivate the analysis: health shocks may tighten household budgets, inducing substitution toward home-produced goods (income effect), or they may reduce the physical and functional capacity to perform domestic tasks (impairing effect). Using longitudinal data from the Health and Retirement Study, I estimate condition-specific causal effects of ten health conditions on home production in a staggered difference-in-differences design. Conditions that impair functional capacity, such as psychiatric conditions, depression on the Center for Epidemiological Studies Depression (CES-D) scale, and adverse self-reported health, reduce home production substantially. Psychiatric conditions reduce weekly home production by 3.2&#xa0;hours, a 16% decline; CES-D depression and self-reported health shocks each reduce it by approximately 1&#xa0;hour per week. Conditions that raise out-of-pocket medical costs but impose modest functional limitations produce no increase. The evidence therefore supports the impairing effect and gives no support to the income effect. The decline is not fully offset by increased help utilization or by spending on market substitutes such as housekeeping services, prepared meals, and yard work. Health shocks thus impose welfare costs beyond what monetary measures alone capture, with direct implications for the design of home- and community-based support services for retirees.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    },
+    {
+      "pmid": "42905610",
+      "doi": "10.1002/hec.70161",
+      "title": "Aging Out of Coverage: Lessons From the West Virginia $1,000 Adult Dental Benefit.",
+      "abstract": "This paper studies the utilization of dental services during the recent implementation of an adult (age 21 and over) Medicaid dental benefit in West Virginia. We analyze claims data and find: (1) before implementation, quarterly utilization of preventative and restorative services falls from 8% at age 20 to virtually 0% at age 21; (2) post-implementation, utilization falls from 8% at age 20 to 5% at age 21, implying a net increase of 50% of baseline utilization; (3) the net effect of the dental benefit is significantly larger in counties with a larger number of oral health care provider practices. Our results provide evidence that public health insurance expansions are dampened in markets with a limited supply of provider practices.",
+      "journal": "Health economics",
+      "publicationDate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42905610/",
+      "summary": "This paper studies the utilization of dental services during the recent implementation of an adult (age 21 and over) Medicaid dental benefit in West Virginia. We analyze claims data and find: (1) before implementation, quarterly utilization of preventative and restorative services falls from 8% at age 20 to virtually 0% at age 21; (2) post-implementation, utilization falls from 8% at age 20 to 5% at age 21, implying a net increase of 50% of baseline utilization; (3) the net effect of the dental benefit is significantly larger in counties with a larger number of oral health care provider practices. Our results provide evidence that public health insurance expansions are dampened in markets with a limited supply of provider practices.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    },
+    {
+      "pmid": "42876017",
+      "doi": "10.1002/hec.70160",
+      "title": "The Impact of Repealing Certificate-of-Need Laws on Healthcare Spending: A Causal Analysis.",
+      "abstract": "Certificate-of-Need laws in 35 US states require healthcare providers to obtain government approval before building new facilities or expanding services. Their stated goal is to ensure a genuine community need and avoid redundant services, with the aim of controlling healthcare costs and distributing resources fairly, although their effectiveness is debated. Our study differs from previous literature as we present the causal effects of repealing Certificate-of-Need laws on various healthcare expenses using modern difference-in-differences techniques and event studies. Our findings suggest that repealing Certificate-of-Need laws can reduce the burden of healthcare spending.",
+      "journal": "Health economics",
+      "publicationDate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42876017/",
+      "summary": "Certificate-of-Need laws in 35 US states require healthcare providers to obtain government approval before building new facilities or expanding services. Their stated goal is to ensure a genuine community need and avoid redundant services, with the aim of controlling healthcare costs and distributing resources fairly, although their effectiveness is debated. Our study differs from previous literature as we present the causal effects of repealing Certificate-of-Need laws on various healthcare expenses using modern difference-in-differences techniques and event studies. Our findings suggest that repealing Certificate-of-Need laws can reduce the burden of healthcare spending.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    },
+    {
+      "pmid": "42816954",
+      "doi": "10.1002/hec.70153",
+      "title": "Nonparametric Regression for Cost-Effectiveness Analyses With Observational Data-A Tutorial.",
+      "abstract": "Healthcare decision-making often requires selecting among multiple treatment options under budget constraints, particularly when one option is more effective but also more costly. Cost-effectiveness analysis (CEA) provides a framework for evaluating whether the health benefits of a treatment justify its additional costs. A key component of a CEA is the estimation of treatment effects on both health outcomes and costs, which becomes challenging when using observational data, due to potential confounding. While advanced causal inference methods exist for use in such circumstances, their adoption in CEAs remains limited, with many studies relying on overly simplistic methods such as linear regression or propensity score matching. In this paper, we address this gap by introducing cost-effectiveness researchers to modern nonparametric regression models, with a particular focus on Bayesian Additive Regression Trees (BART). We provide guidance on how to implement BART in CEAs, including code examples, and discuss its advantages in producing more robust and credible estimates from observational data.",
+      "journal": "Health economics",
+      "publicationDate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42816954/",
+      "summary": "Healthcare decision-making often requires selecting among multiple treatment options under budget constraints, particularly when one option is more effective but also more costly. Cost-effectiveness analysis (CEA) provides a framework for evaluating whether the health benefits of a treatment justify its additional costs. A key component of a CEA is the estimation of treatment effects on both health outcomes and costs, which becomes challenging when using observational data, due to potential confounding. While advanced causal inference methods exist for use in such circumstances, their adoption in CEAs remains limited, with many studies relying on overly simplistic methods such as linear regression or propensity score matching. In this paper, we address this gap by introducing cost-effectiveness researchers to modern nonparametric regression models, with a particular focus on Bayesian Additive Regression Trees (BART). We provide guidance on how to implement BART in CEAs, including code examples, and discuss its advantages in producing more robust and credible estimates from observational data.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    },
+    {
+      "pmid": "42799338",
+      "doi": "10.1002/hec.70151",
+      "title": "Pursuing Affordability, Fairness, and Efficiency in the U.S. Commercial Health Insurance Market.",
+      "abstract": "The high cost of health insurance and health care services in the US is affecting not only the uninsured and lower income households, but is beginning to reach into the middle class. Current health insurance benefit designs often fail to address two forms of market failure: poor consumer information and distorted prices. These market failures distort the market for health care services, and contribute to unaffordable health insurance. When combined with the pooling function of health insurance, those sources of market failure also result in income redistributions that arguably are unfair. Using data from the 2019-2022 Medical Expenditure Panel Survey, we provide a detailed analysis of the population experiencing affordability problems. We then explain how existing health insurance benefit designs fail to address those sources of market failure. Finally, we describe a novel benefit design that improves information by telling consumers where to find providers with lower total cost of care and reduces price distortions by sharing the savings with consumers who choose lower cost providers. These steps improve the efficiency of the health care services market and reduce interpersonal subsidies of consumers who prefer higher cost providers.",
+      "journal": "Health economics",
+      "publicationDate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42799338/",
+      "summary": "The high cost of health insurance and health care services in the US is affecting not only the uninsured and lower income households, but is beginning to reach into the middle class. Current health insurance benefit designs often fail to address two forms of market failure: poor consumer information and distorted prices. These market failures distort the market for health care services, and contribute to unaffordable health insurance. When combined with the pooling function of health insurance, those sources of market failure also result in income redistributions that arguably are unfair. Using data from the 2019-2022 Medical Expenditure Panel Survey, we provide a detailed analysis of the population experiencing affordability problems. We then explain how existing health insurance benefit designs fail to address those sources of market failure. Finally, we describe a novel benefit design that improves information by telling consumers where to find providers with lower total cost of care and reduces price distortions by sharing the savings with consumers who choose lower cost providers. These steps improve the efficiency of the health care services market and reduce interpersonal subsidies of consumers who prefer higher cost providers.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
+}
