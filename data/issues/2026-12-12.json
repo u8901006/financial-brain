@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-12",
+  "label": "2026年12月12日（週六）",
+  "generatedAt": "2026-12-12T17:26:37.241Z",
+  "totalCandidates": 13,
+  "newPapers": 1,
+  "papers": [
+    {
+      "pmid": "43172456",
+      "doi": "10.1016/j.neuroimage.2026.122397",
+      "title": "Functional neuroanatomical pattern of encoding quality during narrative encoding predicts subsequent story ending originality.",
+      "abstract": "Creative ideation depends not only on how much information is encoded but also on how that information is organized. Although memory-creativity interactions are well documented, it remains unclear whether the structural quality of encoding-the extent to which narrative information is encoded comprehensively and evenly across events-predicts creative generation and how this process is supported by the brain. Here, participants listened to naturalistic story backgrounds, freely recalled them, and created original story endings. We quantified encoding quality as encoding breadth (mean event recall) minus encoding dispersion (standard deviation of event recall), a metric that captures balanced, non-narrow encoding and is independent of overall recall amount. Across four independent narratives spanning crime, romance, and fantasy genres, higher encoding quality predicted greater story-ending originality. Using fMRI data collected during narrative listening, we applied connectome-based predictive modeling and identified a cross-story functional connectivity pattern that predicted story originality; the strongest contributing network pairs were DMN-FPCN, DMN-DAN, and DMN-SMN. Encoding quality mediated the association between this neural pattern and story originality. These findings were consistent across narrative genres. Collectively, this study identifies balanced encoding as a quantifiable organizational principle of memory that supports creative recombination, providing empirical evidence for how the structure, rather than merely the amount, of encoded experience shapes creativity.",
+      "journal": "NeuroImage",
+      "publicationDate": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172456/",
+      "summary": "Creative ideation depends not only on how much information is encoded but also on how that information is organized. Although memory-creativity interactions are well documented, it remains unclear whether the structural quality of encoding-the extent to which narrative information is encoded comprehensively and evenly across events-predicts creative generation and how this process is supported by the brain. Here, participants listened to naturalistic story backgrounds, freely recalled them, and created original story endings. We quantified encoding quality as encoding breadth (mean event recall) minus encoding dispersion (standard deviation of event recall), a metric that captures balanced, non-narrow encoding and is independent of overall recall amount. Across four independent narratives spanning crime, romance, and fantasy genres, higher encoding quality predicted greater story-ending originality. Using fMRI data collected during narrative listening, we applied connectome-based predictive modeling and identified a cross-story functional connectivity pattern that predicted story originality; the strongest contributing network pairs were DMN-FPCN, DMN-DAN, and DMN-SMN. Encoding quality mediated the association between this neural pattern and story originality. These findings were consistent across narrative genres. Collectively, this study identifies balanced encoding as a quantifiable organizational principle of memory that supports creative recombination, providing empirical evidence for how the structure, rather than merely the amount, of encoded experience shapes creativity.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
+}
