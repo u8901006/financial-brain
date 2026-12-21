@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-21",
+  "label": "2026年12月21日（週一）",
+  "generatedAt": "2026-12-21T09:48:31.100Z",
+  "totalCandidates": 16,
+  "newPapers": 1,
+  "papers": [
+    {
+      "pmid": "43217941",
+      "doi": "10.1016/j.biopsycho.2026.109454",
+      "title": "Transcranial static magnetic stimulation of the ventromedial prefrontal cortex modulates emotional scene processing.",
+      "abstract": "Transcranial static magnetic stimulation (tSMS) is a non-invasive brain stimulation method known to reduce neural excitability across visual, motor, and somatosensory regions. Building on previous research where inhibitory transcranial direct current stimulation (tDCS) of the ventromedial prefrontal cortex (vmPFC) heightened negative affective processing over positive, researchers tested whether vmPFC-targeted tSMS would yield similar emotional biases. In a study of 101 participants, whole-head electroencephalography (EEG) recorded neural activity during passive viewing of emotional images while comparing sham (placebo) stimulation against verum tSMS using both south or north magnetic poles. Verum tSMS significantly reduced neural responses to positive scenes while increasing activity for negative scenes across the vmPFC, right visual stream, and fronto-parietal cortex, replicating the effects of inhibitory tDCS. This stimulation by valence interaction was not significantly moderated by magnet polarity, which was included as a between-subjects control factor. Subjective valence and arousal ratings showed no robust stimulation by valence interaction. Overall, these findings demonstrate that short-term static magnetic field exposure can alter affective processing. Given that such shifts could carry detrimental psychological consequences, further replication and long-term studies are essential to establish safe exposure thresholds.",
+      "journal": "Biological psychology",
+      "publicationDate": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217941/",
+      "summary": "Transcranial static magnetic stimulation (tSMS) is a non-invasive brain stimulation method known to reduce neural excitability across visual, motor, and somatosensory regions. Building on previous research where inhibitory transcranial direct current stimulation (tDCS) of the ventromedial prefrontal cortex (vmPFC) heightened negative affective processing over positive, researchers tested whether vmPFC-targeted tSMS would yield similar emotional biases. In a study of 101 participants, whole-head electroencephalography (EEG) recorded neural activity during passive viewing of emotional images while comparing sham (placebo) stimulation against verum tSMS using both south or north magnetic poles. Verum tSMS significantly reduced neural responses to positive scenes while increasing activity for negative scenes across the vmPFC, right visual stream, and fronto-parietal cortex, replicating the effects of inhibitory tDCS. This stimulation by valence interaction was not significantly moderated by magnet polarity, which was included as a between-subjects control factor. Subjective valence and arousal ratings showed no robust stimulation by valence interaction. Overall, these findings demonstrate that short-term static magnetic field exposure can alter affective processing. Given that such shifts could carry detrimental psychological consequences, further replication and long-term studies are essential to establish safe exposure thresholds.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
+}
