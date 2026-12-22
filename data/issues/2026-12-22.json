@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "label": "2026年12月22日（週二）",
+  "generatedAt": "2026-12-22T09:37:46.026Z",
+  "totalCandidates": 17,
+  "newPapers": 1,
+  "papers": [
+    {
+      "pmid": "43223247",
+      "doi": "10.1016/j.biopsycho.2026.109455",
+      "title": "Cross-modal generalization of appetitive conditioned responses.",
+      "abstract": "Generalization of conditioned responses is an adaptive mechanism, which may turn pathological when responses are overgeneralized to a large number of stimuli. Recent research has demonstrated that defensive responses acquired to a visual conditioned stimulus (vCS+) generalize to semantically related sounds (aGS+). In this study, we tested whether 65 healthy individuals generalize conditioned appetitive responses from pictures associated with a reward to semantically related sounds. During acquisition, pictures were presented either with (vCS+, e.g. a typewriter) or without (vCS-, a telephone) an appetitive US (.50 &#x20ac;). During test, the appetitive US was never delivered and half of the participants (unimodal group) were presented with the vCS+ and vCS-, whereas the other half (cross-modal group) heard sounds that were semantically related to the vCS+ (aGS+, e.g. sound of a typewriter) or the vCS- (aGS-, e.g. telephone ringing). All participants acquired appetitive self-reported conditioned responses as indicated by higher arousal, valence, appeal, and US-expectancy ratings. The lower corrugator supercilii activity to vCS+ vs. vCS- may reflect the unconditioned response as the effects overlaps with the delivery of the appetitive US. Within the cross-modal group, arousal ratings, US expectancy as well as skin conductance responses generalized from the conditioned pictures (vCS+) to semantically related sounds (aGS+). In contrast, no generalization was observed for valence and appeal ratings or for the electromyographic activity. These results partly demonstrate cross-modal generalization of conditioned appetitive responses and support the assumed parallelism between aversive and appetitive conditioning.",
+      "journal": "Biological psychology",
+      "publicationDate": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223247/",
+      "summary": "Generalization of conditioned responses is an adaptive mechanism, which may turn pathological when responses are overgeneralized to a large number of stimuli. Recent research has demonstrated that defensive responses acquired to a visual conditioned stimulus (vCS+) generalize to semantically related sounds (aGS+). In this study, we tested whether 65 healthy individuals generalize conditioned appetitive responses from pictures associated with a reward to semantically related sounds. During acquisition, pictures were presented either with (vCS+, e.g. a typewriter) or without (vCS-, a telephone) an appetitive US (.50 &#x20ac;). During test, the appetitive US was never delivered and half of the participants (unimodal group) were presented with the vCS+ and vCS-, whereas the other half (cross-modal group) heard sounds that were semantically related to the vCS+ (aGS+, e.g. sound of a typewriter) or the vCS- (aGS-, e.g. telephone ringing). All participants acquired appetitive self-reported conditioned responses as indicated by higher arousal, valence, appeal, and US-expectancy ratings. The lower corrugator supercilii activity to vCS+ vs. vCS- may reflect the unconditioned response as the effects overlaps with the delivery of the appetitive US. Within the cross-modal group, arousal ratings, US expectancy as well as skin conductance responses generalized from the conditioned pictures (vCS+) to semantically related sounds (aGS+). In contrast, no generalization was observed for valence and appeal ratings or for the electromyographic activity. These results partly demonstrate cross-modal generalization of conditioned appetitive responses and support the assumed parallelism between aversive and appetitive conditioning.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
+}
