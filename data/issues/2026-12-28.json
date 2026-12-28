@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28",
+  "label": "2026年12月28日（週一）",
+  "generatedAt": "2026-12-28T10:28:51.920Z",
+  "totalCandidates": 20,
+  "newPapers": 1,
+  "papers": [
+    {
+      "pmid": "43243853",
+      "doi": "10.1016/j.biopsycho.2026.109452",
+      "title": "Navigating Dynamic Risks: Outcome Monitoring and Evaluation under Escalating Risk.",
+      "abstract": "Real-world risk-taking unfolds through sequences of decisions where stakes escalate incrementally. Yet most ERP research examines isolated outcomes, leaving neural processing of accumulating risk poorly understood. We developed an ERP-adapted Columbia Card Task enabling precise temporal analysis of feedback processing across consecutive outcomes, systematically manipulating gain amounts, loss amounts, and loss probability while recording EEG in 25 participants. We measured early outcome detection via the feedback-related negativity (FRN) and reward positivity (RewP) and later evaluative processing via the P3b. Early outcome processing tentatively depended on the potential loss amount. FRN amplitudes differentiated between positive and negative outcomes when large losses were at stake but not when losses were small, an effect carried by more pronounced responses to negative outcomes under large losses. The RewP showed a similar but less well supported pattern. Gain amount and loss probability did not modulate early components, and we found no evidence that they changed across the feedback sequence. In contrast, the P3b was larger for negative than for positive outcomes, and this difference increased across the feedback sequence as risk accumulated, without evidence for a dependence on the stakes. Exploratory analyses did not provide consistent evidence that individual risk propensity modulated these patterns. With early processing scaling with the consequences at stake and later evaluation increasingly focusing on negative outcomes as the feedback sequence progresses, these findings suggest that outcome monitoring under escalating risk is not a fixed response to outcome valence.",
+      "journal": "Biological psychology",
+      "publicationDate": "2026-12-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243853/",
+      "summary": "Real-world risk-taking unfolds through sequences of decisions where stakes escalate incrementally. Yet most ERP research examines isolated outcomes, leaving neural processing of accumulating risk poorly understood. We developed an ERP-adapted Columbia Card Task enabling precise temporal analysis of feedback processing across consecutive outcomes, systematically manipulating gain amounts, loss amounts, and loss probability while recording EEG in 25 participants. We measured early outcome detection via the feedback-related negativity (FRN) and reward positivity (RewP) and later evaluative processing via the P3b. Early outcome processing tentatively depended on the potential loss amount. FRN amplitudes differentiated between positive and negative outcomes when large losses were at stake but not when losses were small, an effect carried by more pronounced responses to negative outcomes under large losses. The RewP showed a similar but less well supported pattern. Gain amount and loss probability did not modulate early components, and we found no evidence that they changed across the feedback sequence. In contrast, the P3b was larger for negative than for positive outcomes, and this difference increased across the feedback sequence as risk accumulated, without evidence for a dependence on the stakes. Exploratory analyses did not provide consistent evidence that individual risk propensity modulated these patterns. With early processing scaling with the consequences at stake and later evaluation increasingly focusing on negative outcomes as the feedback sequence progresses, these findings suggest that outcome monitoring under escalating risk is not a fixed response to outcome valence.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
+}
