@@ -1,8 +1,22 @@
 {
-  "date": "2026-12-29",
-  "label": "2026年12月29日（週二）",
-  "generatedAt": "2026-12-29T10:07:00.097Z",
-  "totalCandidates": 14,
-  "newPapers": 0,
-  "papers": []
+  "date": "2026-12-30",
+  "label": "2026年12月30日（週三）",
+  "generatedAt": "2026-12-30T09:59:33.042Z",
+  "totalCandidates": 15,
+  "newPapers": 1,
+  "papers": [
+    {
+      "pmid": "43254328",
+      "doi": "10.1016/j.biopsycho.2026.109457",
+      "title": "Sex and Menstrual-Cycle Differences in LPP Responses to Erotic Stimuli: A Large Multi-site EEG Study.",
+      "abstract": "Although sex differences in responses to erotic stimuli have been widely discussed, it remains unclear whether heterosexual men and women differ in their Late Positive Potential (LPP), an EEG measure of emotional and motivational processing, when viewing erotic pictures of women and men. Utilizing an extensive dataset from the multi-site CoScience EEG-Personality Project (N = 730), we examined the LPP reactivity during a response matching task involving visual stimuli. Consistent with prior research, erotic pictures reliably elicited greater LPP amplitudes compared to non-erotic pictures, thus validating their motivational significance and salience. More notably, clear sex-specific response patterns emerged within this heterosexual sample: Men demonstrated significantly heightened LPP responses when viewing opposite-sex erotic pictures, in alignment with their self-reported sexual orientation. Conversely, women exhibited larger LPP amplitudes to erotic pictures depicting women, consistent with broader or less category-specific responsiveness. These patterns were also reflected in self-reports, with women (compared to men) rating same-sex pictures as more positive and arousing. The preregistered menstrual-cycle analysis did not reveal robust phase differences, although exploratory analyses in naturally cycling women suggested modest cycle-related variation in LPP responses to erotic versus non-erotic pictures. Overall, these results highlight the complexity of sex and menstrual-cycle-related influences on neural responses to erotic stimuli, emphasizing the importance of large-scale studies. The robustness of these findings was additionally evaluated using a cooperative forking-path analysis.",
+      "journal": "Biological psychology",
+      "publicationDate": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254328/",
+      "summary": "Although sex differences in responses to erotic stimuli have been widely discussed, it remains unclear whether heterosexual men and women differ in their Late Positive Potential (LPP), an EEG measure of emotional and motivational processing, when viewing erotic pictures of women and men. Utilizing an extensive dataset from the multi-site CoScience EEG-Personality Project (N = 730), we examined the LPP reactivity during a response matching task involving visual stimuli. Consistent with prior research, erotic pictures reliably elicited greater LPP amplitudes compared to non-erotic pictures, thus validating their motivational significance and salience. More notably, clear sex-specific response patterns emerged within this heterosexual sample: Men demonstrated significantly heightened LPP responses when viewing opposite-sex erotic pictures, in alignment with their self-reported sexual orientation. Conversely, women exhibited larger LPP amplitudes to erotic pictures depicting women, consistent with broader or less category-specific responsiveness. These patterns were also reflected in self-reports, with women (compared to men) rating same-sex pictures as more positive and arousing. The preregistered menstrual-cycle analysis did not reveal robust phase differences, although exploratory analyses in naturally cycling women suggested modest cycle-related variation in LPP responses to erotic versus non-erotic pictures. Overall, these results highlight the complexity of sex and menstrual-cycle-related influences on neural responses to erotic stimuli, emphasizing the importance of large-scale studies. The robustness of these findings was additionally evaluated using a cooperative forking-path analysis.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
 }
