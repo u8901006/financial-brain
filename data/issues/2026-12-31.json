@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "label": "2026年12月31日（週四）",
+  "generatedAt": "2026-12-31T09:54:18.971Z",
+  "totalCandidates": 13,
+  "newPapers": 1,
+  "papers": [
+    {
+      "pmid": "43258820",
+      "doi": "10.1016/j.biopsycho.2026.109458",
+      "title": "Behavioral and Electrophysiological Signatures of Habitual Responding to Food Cues in Individuals with Overweight or Obesity: A Longitudinal Study.",
+      "abstract": "Habitual responding is considered a key mechanism underlying the development and maintenance of obesity. However, evidence regarding whether individuals with overweight or obesity exhibit enhanced food-related habitual responding remains inconsistent. This study combined behavioral measures, event-related potentials (ERPs), and longitudinal follow-up data to examine the neural correlates of food-related habitual processing in individuals with overweight or obesity. 58 female participants (29 per group) participated in a time-pressured instrumental learning task and a sensory-specific satiety devaluation task. Reaction times (RT) and ERPs were recorded during the test phase, and BMI was assessed longitudinally over approximately 9 months in a reduced sample. Behavioral results indicated that the group with overweight or obesity exhibited greater RT switching costs in response to devalued food cues. ERP findings revealed that the group with overweight or obesity showed greater amplitudes during the early visual processing stage (P1); in the later P3 time window, a spatially dissociated topographic pattern was observed, characterized by enhanced amplitudes at the parieto-occipital site and reduced amplitudes at the fronto-central sites in the group with overweight or obesity relative to the healthy weight group. Longitudinal follow-up revealed that P1 difference amplitudes at Oz were associated with subsequent changes in BMI. The findings indicate that individuals with overweight or obesity exhibit enhanced habitual responding to food cues. Early automatic attentional processing (P1) showed a selective association with subsequent weight change. The study may provide preliminary evidence relevant to understanding habitual eating behavior in individuals with overweight or obesity.",
+      "journal": "Biological psychology",
+      "publicationDate": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258820/",
+      "summary": "Habitual responding is considered a key mechanism underlying the development and maintenance of obesity. However, evidence regarding whether individuals with overweight or obesity exhibit enhanced food-related habitual responding remains inconsistent. This study combined behavioral measures, event-related potentials (ERPs), and longitudinal follow-up data to examine the neural correlates of food-related habitual processing in individuals with overweight or obesity. 58 female participants (29 per group) participated in a time-pressured instrumental learning task and a sensory-specific satiety devaluation task. Reaction times (RT) and ERPs were recorded during the test phase, and BMI was assessed longitudinally over approximately 9 months in a reduced sample. Behavioral results indicated that the group with overweight or obesity exhibited greater RT switching costs in response to devalued food cues. ERP findings revealed that the group with overweight or obesity showed greater amplitudes during the early visual processing stage (P1); in the later P3 time window, a spatially dissociated topographic pattern was observed, characterized by enhanced amplitudes at the parieto-occipital site and reduced amplitudes at the fronto-central sites in the group with overweight or obesity relative to the healthy weight group. Longitudinal follow-up revealed that P1 difference amplitudes at Oz were associated with subsequent changes in BMI. The findings indicate that individuals with overweight or obesity exhibit enhanced habitual responding to food cues. Early automatic attentional processing (P1) showed a selective association with subsequent weight change. The study may provide preliminary evidence relevant to understanding habitual eating behavior in individuals with overweight or obesity.",
+      "classification": "Fallback",
+      "significance": "模型處理失敗：Zhipu request failed: 401",
+      "modelUsed": "fallback-local"
+    }
+  ]
+}
